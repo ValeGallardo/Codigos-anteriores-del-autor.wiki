@@ -1,0 +1,4 @@
+Hola! Que bueno que encuentres de interés mis codigos, aunque sean casi de juguete.
+Para que sepas una breve descripcion de los codigos
+1) El de ejecuciones funciona para descargar y compilar en un solo excel archivos trimestrales subidos por DNAP (Direccion Nacional de Asuntos Provinciales) que de otra forma deberia hacerse manual. Permite conseguir una pequeña serie de datos hasta el trimestre que requiera el analisis. Use esto para informes provinciales de coyuntura.
+2) El segundo codigo es un mapa estatitco de la cantidad de alumnos universitarios por departamente hecho con los shapefiles de IDECOR. 
